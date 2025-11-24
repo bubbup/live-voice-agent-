@@ -1,0 +1,26 @@
+# Core LiveKit framework
+livekit>=0.17.0
+livekit-agents>=0.9.0
+livekit-api>=0.6.0
+
+# LiveKit plugins
+livekit-plugins-openai>=0.7.0
+livekit-plugins-silero>=0.7.0
+livekit-plugins-elevenlabs>=0.7.0
+
+# Whisper for local STT
+openai-whisper>=20231117
+torch>=2.6.0
+torchaudio>=2.6.0
+
+# HuggingFace for model download
+transformers>=4.35.0
+huggingface-hub>=0.19.0
+
+# Utilities
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+numpy>=1.24.0
+
+# Optional: faster inference
+# faster-whisper>=0.10.0
